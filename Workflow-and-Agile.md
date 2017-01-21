@@ -1,0 +1,1 @@
+## Here are some reminders of Agile Guidelines we'd like to uphold as a team.
