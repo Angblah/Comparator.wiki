@@ -6,7 +6,7 @@
 ###Javascript:
 
 ###React:
-[Top 5 Tutorials for Getting Started with React](http://andrewhfarmer.com/getting-started-tutorials/)
+[Top 5 Tutorials for Getting Started with React](http://andrewhfarmer.com/getting-started-tutorials/)  
 * [Facebook's React Tutorial](https://facebook.github.io/react/tutorial/tutorial.html)
 * [A Comprehensive Guide to Building Apps with React.js](https://tylermcginnis.com/reactjs-tutorial-a-comprehensive-guide-to-building-apps-with-react/)
 * [React.js Fundamentals Video Course](https://online.reacttraining.com/p/reactjsfundamentals)
