@@ -14,6 +14,7 @@
 [React Beginner Tips for Non-Beginners](https://camjackson.net/post/9-things-every-reactjs-beginner-should-know)  
 [React Bootstrap Components](https://react-bootstrap.github.io/components.html#top)  
 [DraftJS](https://github.com/facebook/draft-js)  
+[Benefits DraftJS](https://code.facebook.com/posts/1684092755205505/facebook-open-sources-rich-text-editor-draft-js/)  
 [React Rich Text Editor](https://github.com/sstur/react-rte)
 
 ###Heroku:
