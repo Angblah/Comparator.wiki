@@ -1,29 +1,25 @@
-### Welcome to the Resources Page! Here are a bunch of resources that are useful for this application. Feel free to add your own!
+## Welcome to the Resources Page! Here are a bunch of resources that are useful for this application. Feel free to add your own!
 
-##Python:
+###Python:
 [How to Think Like a Computer Scientist: Learning with Python](http://openbookproject.net/thinkcs/python/english3e/)
 
-##Javascript:
+###Javascript:
 
-##React:
+###React:
 [Top 5 Tutorials for Getting Started with React](http://andrewhfarmer.com/getting-started-tutorials/)
 * [Facebook's React Tutorial](https://facebook.github.io/react/tutorial/tutorial.html)
 * [A Comprehensive Guide to Building Apps with React.js](https://tylermcginnis.com/reactjs-tutorial-a-comprehensive-guide-to-building-apps-with-react/)
 * [React.js Fundamentals Video Course](https://online.reacttraining.com/p/reactjsfundamentals)
 
-[React Beginner Tips for Non-Beginners](https://camjackson.net/post/9-things-every-reactjs-beginner-should-know)
-
-[React Bootstrap Components](https://react-bootstrap.github.io/components.html#top)
-
-[DraftJS](https://github.com/facebook/draft-js)
-
+[React Beginner Tips for Non-Beginners](https://camjackson.net/post/9-things-every-reactjs-beginner-should-know)  
+[React Bootstrap Components](https://react-bootstrap.github.io/components.html#top)  
+[DraftJS](https://github.com/facebook/draft-js)  
 [React Rich Text Editor](https://github.com/sstur/react-rte)
 
-##Heroku:
+###Heroku:
 
-##Flask:
+###Flask:
 
-## Useful Stackoverflow Posts:
-[Pass data from Flask to Javascript](http://stackoverflow.com/questions/11178426/how-can-i-pass-data-from-flask-to-javascript-in-a-template)
-
+### Useful Stackoverflow Posts:
+[Pass data from Flask to Javascript](http://stackoverflow.com/questions/11178426/how-can-i-pass-data-from-flask-to-javascript-in-a-template)  
 [Posting data from ReactJS Form](http://stackoverflow.com/questions/30685643/react-js-how-to-i-go-about-getting-data-from-my-form-and-posting-it)
