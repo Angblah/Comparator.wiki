@@ -1,3 +1,5 @@
+### Welcome to the Resources Page! Here are a bunch of resources that are useful for this application. Feel free to add your own!
+
 ##Python:
 [How to Think Like a Computer Scientist: Learning with Python](http://openbookproject.net/thinkcs/python/english3e/)
 
