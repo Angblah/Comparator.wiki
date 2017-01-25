@@ -23,6 +23,9 @@
 ###Heroku:
 
 ###Flask:
+[Ajax Examples in Flask](https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-xv-ajax)  
+[Examples of Flask and Socket.io for more Client-Server Interaction](https://code.tutsplus.com/tutorials/build-a-real-time-chat-application-with-modulus-and-python--cms-24462)  
+[Nested Tempaltes Using Flask and Partials](http://stackoverflow.com/questions/10946795/render-multiple-templates-at-once-in-flask)  
 
 ### Useful Stackoverflow Posts:
 [Pass data from Flask to Javascript](http://stackoverflow.com/questions/11178426/how-can-i-pass-data-from-flask-to-javascript-in-a-template)  
