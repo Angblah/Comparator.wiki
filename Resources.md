@@ -29,5 +29,5 @@
 
 ### Useful Stackoverflow Posts:
 [Pass data from Flask to Javascript](http://stackoverflow.com/questions/11178426/how-can-i-pass-data-from-flask-to-javascript-in-a-template)  
-* [JsFiddle Example of passing data from HTML to ReactJS](https://jsfiddle.net/sbpkj5px/)
+* [JsFiddle Example of passing data from HTML to ReactJS](https://jsfiddle.net/sbpkj5px/)  
 [Posting data from ReactJS Form](http://stackoverflow.com/questions/30685643/react-js-how-to-i-go-about-getting-data-from-my-form-and-posting-it)
