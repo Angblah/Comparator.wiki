@@ -6,11 +6,18 @@
 * See also: [Pass data from Flask to Javascript](http://stackoverflow.com/questions/11178426/how-can-i-pass-data-from-flask-to-javascript-in-a-template) 
 
 
-###Javascript:
+###Javascript/Webpack/Babel/NPM:
+[Javascript and Modules in NPM and ES6](http://wesbos.com/javascript-modules/)
+
+Tutorials used to shift to Webpack/Babel:
+* [Philip Guo - Dec 2015](http://www.pgbovine.net/react-babel-webpack-javascript-es6-setup.htm)
+* [Setting Up Your React Dev Environment Easily - kirupa - Oct 2016](https://www.kirupa.com/react/setting_up_react_environment.htm)
+* [A New Stack for 2016 - Ed Spencer - March 2016](https://edspencer.net/2016/03/20/a-new-stack-for-2016-getting-started-with-react-es6-and-webpack/)
+[Webpack's Main Pages](https://webpack.js.org)
 
 ###React:
 [Top 5 Tutorials for Getting Started with React](http://andrewhfarmer.com/getting-started-tutorials/)  
-* [Facebook's React Tutorial](https://facebook.github.io/react/tutorial/tutorial.html)
+* [Facebook's React Tutorial **MOST UP TO DATE SYNTAX**](https://facebook.github.io/react/tutorial/tutorial.html)
 * [A Comprehensive Guide to Building Apps with React.js](https://tylermcginnis.com/reactjs-tutorial-a-comprehensive-guide-to-building-apps-with-react/)
 * [React.js Fundamentals Video Course](https://online.reacttraining.com/p/reactjsfundamentals)
 
@@ -20,14 +27,21 @@
 [Benefits DraftJS](https://code.facebook.com/posts/1684092755205505/facebook-open-sources-rich-text-editor-draft-js/)  
 [React Rich Text Editor](https://github.com/sstur/react-rte)
 
+[Styling React Components in Sass???](http://hugogiraudel.com/2015/06/18/styling-react-components-in-sass/)
+
 ###Heroku:
 
 ###Flask:
 [Ajax Examples in Flask](https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-xv-ajax)  
 [Examples of Flask and Socket.io for more Client-Server Interaction](https://code.tutsplus.com/tutorials/build-a-real-time-chat-application-with-modulus-and-python--cms-24462)  
-[Nested Tempaltes Using Flask and Partials](http://stackoverflow.com/questions/10946795/render-multiple-templates-at-once-in-flask)  
+[Nested Templates Using Flask and Partials](http://stackoverflow.com/questions/10946795/render-multiple-templates-at-once-in-flask)  
 
 ### Useful Stackoverflow Posts:
 [Pass data from Flask to Javascript](http://stackoverflow.com/questions/11178426/how-can-i-pass-data-from-flask-to-javascript-in-a-template)  
 * [JsFiddle Example of passing data from HTML to ReactJS](https://jsfiddle.net/sbpkj5px/)  
+
 [Posting data from ReactJS Form](http://stackoverflow.com/questions/30685643/react-js-how-to-i-go-about-getting-data-from-my-form-and-posting-it)
+
+###Code Examples that are interesting:
+[React Drag and Drop into boxes](http://codepen.io/kentwilliam/pen/xAKdj)  
+[React DraftJS example with Styles and Comment Creation](http://codepen.io/rkpasia/pen/jqbrpq)
