@@ -34,7 +34,13 @@ Tutorials used to shift to Webpack/Babel:
 ###Flask:
 [Ajax Examples in Flask](https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-xv-ajax)  
 [Examples of Flask and Socket.io for more Client-Server Interaction](https://code.tutsplus.com/tutorials/build-a-real-time-chat-application-with-modulus-and-python--cms-24462)  
-[Nested Templates Using Flask and Partials](http://stackoverflow.com/questions/10946795/render-multiple-templates-at-once-in-flask)  
+[Nested Templates Using Flask and Partials](http://stackoverflow.com/questions/10946795/render-multiple-templates-at-once-in-flask)
+
+###SQL/Database:
+
+[live-edit database] (http://rextester.com/live/TCR67481)
+Contains version of database with stored functions for testing purposes.
+WARNING: not all tables/stored functions may be up-to-date as certain things cannot be accomplished in rextester (using extensions, for example).
 
 ### Useful Stackoverflow Posts:
 [Pass data from Flask to Javascript](http://stackoverflow.com/questions/11178426/how-can-i-pass-data-from-flask-to-javascript-in-a-template)  
