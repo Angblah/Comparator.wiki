@@ -27,6 +27,7 @@ To highlight TODOs in comments, "TODO:"
 ### Front-end
 * Input value checking/styling such as matching passwords need to be verified here.
 * Handle values for errors to give alerts to user without page refresh
+* Gets passed data and determines styling/formatting of such
 
 ### Back-end
 * Call DB to verify values
@@ -35,3 +36,4 @@ To highlight TODOs in comments, "TODO:"
 
 ### Database
 * Verify validity of values, and pass results back to the Back-end
+* Store things in a cool manner!
