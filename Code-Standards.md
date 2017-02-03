@@ -22,8 +22,6 @@ To highlight TODOs in comments, "TODO:"
 ### SQL
 * variables lowercase and under_score
 
-***
-
 ##Stack
 
 ### Front-end
