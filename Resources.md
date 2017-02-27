@@ -32,6 +32,7 @@ Tutorials used to shift to Webpack/Babel:
 ###Redux:
 [React 101, Part 2](blog.tighten.co/react-101-using-redux)  
 [React State Management with Redux store](https://onsen.io/blog/react-state-management-redux-store/)
+[Redux Official Manual](http://redux.js.org/docs/basics/UsageWithReact.html)
 
 ###Heroku:
 
