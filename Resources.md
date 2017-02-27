@@ -29,6 +29,10 @@ Tutorials used to shift to Webpack/Babel:
 
 [Styling React Components in Sass???](http://hugogiraudel.com/2015/06/18/styling-react-components-in-sass/)
 
+###Redux:
+[React 101, Part 2](blog.tighten.co/react-101-using-redux)
+[React State Management with Redux store](https://onsen.io/blog/react-state-management-redux-store/)
+
 ###Heroku:
 
 ###Flask:
