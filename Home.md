@@ -10,3 +10,6 @@ Here's another link to some workflow reminders.
 
 Here's a link to our Coding Standards.  
 [[Code Standards|Code Standards]]
+
+Here's a link to a list of database call methods.
+[[Database Calls|Database Calls]]
