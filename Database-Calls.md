@@ -32,3 +32,5 @@ Template:
 	- copying templates:
 		copy_template()
 	
+Relational Schema Diagram:
+![Relational Schema](https://cloud.githubusercontent.com/assets/4447317/23817030/34aa03c6-05be-11e7-8815-a3f3ed8497aa.png)
