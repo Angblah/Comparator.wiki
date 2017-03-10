@@ -8,6 +8,9 @@ Sheet (both comparisons and templates):
 		add_sheet_attributes()
 	- change attribute field:
 		set_sheet_attribute_field (WARNING: currently vulnerable to sql injection as field can be anything)
+	- sort attributes:
+		by list of id's: sort_by_attribute_ordering
+		by attribute: sort_by_attribute
 
 Comparison:
 
@@ -15,11 +18,13 @@ Comparison:
 		create_new_empty_comparison()
 	- comparison from template:
 		create_comparison_from_user_template()
-	- adding items
+	- adding items:
 		add_comparison_item()
 		add_comparison_item_back()
-	- setting values
+	- setting values:
 		set_comparison_attribute_value()
+	- sort items:
+		sort_by_item_ordering()
 Template:
 
 	- fresh template:
